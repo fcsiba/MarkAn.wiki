@@ -1,6 +1,3 @@
-# Markan - Marketing Analytics  
-Final Year Project Fall 2018 - Spring 2019
-
 #### Introduction  
 Social media has turned out to be a very effective way of sharing one’s opinions with others. Many companies are now running promotional pages to promote their services and products to customers around the globe. They share posts and advertisements on their social media pages, which are widely seen by a variety of people.
 The users or potential customers often tend to write comments and show their sentiments about the product that is being advertised.
